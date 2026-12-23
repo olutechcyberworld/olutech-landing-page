@@ -46,7 +46,7 @@ type ServiceKey = "cafe" | "research" | "lab";
 
 const jobs: { label: string; service: ServiceKey }[] = [
   { label: "Check results or register for something", service: "cafe" },
-  { label: "Print or sort out a document", service: "cafe" },
+  { label: "Prepare a print-ready document", service: "cafe" },
   { label: "Build or refresh my CV", service: "cafe" },
   { label: "Referencing or a similarity report", service: "research" },
   { label: "Prepare a manuscript", service: "research" },

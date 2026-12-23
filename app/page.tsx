@@ -15,9 +15,9 @@ function Icon({ name }: { name: IconName }) {
   if (name === "cafe")
     return (
       <svg {...common}>
-        <path d="M7 9V4h10v5" />
-        <rect x="4" y="9" width="16" height="8" rx="2" />
-        <path d="M7 14h10v6H7z" />
+        <path d="M6 3h8l4 4v14H6z" />
+        <path d="M14 3v4h4" />
+        <path d="M9 12h6M9 16h6" />
       </svg>
     );
   if (name === "research")
@@ -52,10 +52,10 @@ const services: {
     key: "cafe",
     name: "Olutech Digital Cafe",
     short: "Digital Cafe",
-    descriptor: "Cyber Cafe & Digital Services",
+    descriptor: "Online Cyber Cafe & Digital Services",
     lead: "Everyday tasks, done properly.",
-    description: "Results, registrations, printing, documents and CVs, handled by our staff. You see what is needed and what it costs before you pay.",
-    tags: ["Results and registrations", "Printing and documents", "CVs and digital help"],
+    description: "Results, registrations, documents and CVs, handled online by our staff. You see what is needed and what it costs before you pay.",
+    tags: ["Results and registrations", "Print-ready documents", "CVs and digital help"],
     bestFor: "Students, job seekers and busy parents",
     href: "https://cafe.olutechworld.com",
     action: "Open the Digital Cafe"
@@ -127,7 +127,7 @@ function TalkGlyph({ name }: { name: TalkIcon }) {
 const faqs = [
   {
     q: "Which service should I start with?",
-    a: "Choose the Digital Cafe for results, registrations, CVs, printing and documents. Choose the Digital Research Desk for referencing, similarity reports, manuscripts and project support. Choose the Digital Lab when you need a system designed, built, fixed or documented. The finder on this page can point you to the right one."
+    a: "Choose the Digital Cafe for results, registrations, CVs and print-ready documents. It works online only, so we do not print on paper. Choose the Digital Research Desk for referencing, similarity reports, manuscripts and project support. Choose the Digital Lab when you need a system designed, built, fixed or documented. The finder on this page can point you to the right one."
   },
   {
     q: "Do I need an account before I can use a service?",

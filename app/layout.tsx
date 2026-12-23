@@ -6,7 +6,7 @@ import "@fontsource/dm-mono/400.css";
 import "@fontsource/dm-mono/500.css";
 import "./globals.css";
 
-const title = "Olutech DigitalHub | Cyber cafe, research and IoT in Ilorin";
+const title = "Olutech DigitalHub | Online cyber cafe, research and IoT";
 const description =
   "Cafe services, research assistant services and IoT engineering from a registered Ilorin business. See the written scope and price in naira before you pay.";
 
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     "Olutech Digital Cafe",
     "Olutech Digital Research Desk",
     "Olutech Digital Lab",
-    "cyber cafe Ilorin",
+    "online cyber cafe Nigeria",
     "research assistant services Nigeria",
     "IoT and embedded systems Nigeria"
   ],

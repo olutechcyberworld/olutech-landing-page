@@ -1,5 +1,9 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
+// The legal texts are bundled at build time (see next.config.ts), because
+// Cloudflare Workers cannot read project files while serving a request.
+import privacy from "../content/privacy.md";
+import terms from "../content/terms.md";
+
+const documents = { privacy, terms };
 
 /**
  * Minimal Markdown renderer for the two reviewed legal documents.
@@ -48,9 +52,15 @@ export function renderMarkdown(source: string): { title: string; html: string } 
 
     const heading = /^(#{1,3})\s+(.*)$/.exec(line);
     if (heading) {
-      const level = heading[1].length;
-      if (level === 1 && !title) title = heading[2];
-      out.push(`<h${level}>${inline(heading[2])}</h${level}>`);
+      // Headings are already bold, so drop any ** around them. Only the first
+      // "#" is the page title; later "#" lines are treated as section headings.
+      const text = heading[2].replace(/\*\*/g, "").trim();
+      let level = heading[1].length;
+      if (level === 1) {
+        if (title) level = 2;
+        else title = text;
+      }
+      out.push(`<h${level}>${inline(text)}</h${level}>`);
       i += 1;
       continue;
     }
@@ -98,6 +108,5 @@ export function renderMarkdown(source: string): { title: string; html: string } 
 }
 
 export function loadLegalDocument(name: "privacy" | "terms") {
-  const source = readFileSync(join(process.cwd(), "content", `${name}.md`), "utf8");
-  return renderMarkdown(source);
+  return renderMarkdown(documents[name]);
 }
