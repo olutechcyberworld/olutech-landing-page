@@ -13,7 +13,7 @@ Open http://localhost:3000.
 
 ## Service destinations
 
-- Digital Cafe: https://cafe.olutechworld.com
+- e-Services Desk: https://cafe.olutechworld.com
 - Research Desk: https://research.olutechworld.com
 - Digital Lab: https://lab.olutechworld.com
 

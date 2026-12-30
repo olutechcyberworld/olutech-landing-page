@@ -3,7 +3,7 @@ import LegalPage from "../legal-page";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
-  description: "The terms that apply when you use the Olutech Digital Cafe, Research Desk and Digital Lab.",
+  description: "The terms that apply when you use the Olutech e-Services Desk, Research Desk and Digital Lab.",
   alternates: { canonical: "/terms" }
 };
 

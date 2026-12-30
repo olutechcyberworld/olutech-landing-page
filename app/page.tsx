@@ -47,23 +47,26 @@ const services: {
   bestFor: string;
   href: string;
   action: string;
+  comingSoon?: boolean;
 }[] = [
   {
     key: "cafe",
-    name: "Olutech Digital Cafe",
-    short: "Digital Cafe",
-    descriptor: "Online Cyber Cafe & Digital Services",
-    lead: "Everyday tasks, done properly.",
-    description: "Results, registrations, documents and CVs, handled online by our staff. You see what is needed and what it costs before you pay.",
+    name: "Olutech e-Services Desk",
+    short: "e-Services Desk",
+    comingSoon: true,
+    descriptor: "Registrations, results and documents",
+    lead: "The cyber cafe, reimagined.",
+    description: "A stress-free platform you can trust to handle your requests, with no need to walk into a cyber cafe.",
     tags: ["Results and registrations", "Print-ready documents", "CVs and digital help"],
     bestFor: "Students, job seekers and busy parents",
     href: "https://cafe.olutechworld.com",
-    action: "Open the Digital Cafe"
+    action: "Open the e-Services Desk"
   },
   {
     key: "research",
     name: "Olutech Digital Research Desk",
     short: "Digital Research Desk",
+    comingSoon: true,
     descriptor: "Research Assistant Services",
     lead: "Research that holds up under questions.",
     description: "Support with referencing, similarity reports, manuscripts and project writing. The work stays yours. We help you make it stronger.",
@@ -90,7 +93,7 @@ const steps = [
   { title: "Choose a service", text: "Pick the platform that matches the job. Use the finder if you are unsure." },
   { title: "Describe the job", text: "Fill in a guided request. Google sign-in is asked for only where a service needs it." },
   { title: "Review and pay", text: "Read the scope and price. Pay by bank transfer. Work starts once we confirm the credit." },
-  { title: "Collect your result", text: "Follow progress with your reference code, then download your finished work." }
+  { title: "Collect your result", text: "Follow progress with your reference code, then collect your finished work by email or download." }
 ];
 
 const standards = [
@@ -127,11 +130,15 @@ function TalkGlyph({ name }: { name: TalkIcon }) {
 const faqs = [
   {
     q: "Which service should I start with?",
-    a: "Choose the Digital Cafe for results, registrations, CVs and print-ready documents. It works online only, so we do not print on paper. Choose the Digital Research Desk for referencing, similarity reports, manuscripts and project support. Choose the Digital Lab when you need a system designed, built, fixed or documented. The finder on this page can point you to the right one."
+    a: "Choose the e-Services Desk for results, registrations, CVs and print-ready documents. It works online only, so we do not print on paper. Choose the Digital Research Desk for referencing, similarity reports, manuscripts and project support. Choose the Digital Lab when you need a system designed, built, fixed or documented. The e-Services Desk and the Research Desk are opening soon. The finder on this page can point you to the right one."
   },
   {
     q: "Do I need an account before I can use a service?",
-    a: "Not always. You can browse every platform without signing in. Each service tells you before you begin whether a Google sign-in is needed for your request."
+    a: "Not always. Once a platform is open, you can browse it without signing in. Each service tells you before you begin whether a Google sign-in is needed for your request."
+  },
+  {
+    q: "How fast is the e-Services Desk, and how do I get my work?",
+    a: "Standard delivery is within 24 hours. Express costs extra and takes about 2 to 3 hours. Your work arrives by email, or you can download it from your dashboard. Our copies are deleted 7 to 14 days after delivery, so save yours."
   },
   {
     q: "How do payments work?",
@@ -177,7 +184,7 @@ const jsonLd = [
     },
     makesOffer: services.map((service) => ({
       "@type": "Offer",
-      itemOffered: { "@type": "Service", name: service.name, description: service.description, url: service.href }
+      itemOffered: { "@type": "Service", name: service.name, description: service.description, ...(service.comingSoon ? {} : { url: service.href }) }
     }))
   },
   {
@@ -286,21 +293,26 @@ export default function Home() {
                         <span className="face-icon"><Icon name={service.key} /></span>
                         <h3>{service.name}</h3>
                         <p className="descriptor">{service.descriptor}</p>
+                        {service.comingSoon && <p className="soon-badge">Opening soon</p>}
                         <p className="face-lead">{service.lead}</p>
                         <ul className="tag-list tag-list-front">
                           {service.tags.map((tag) => <li key={tag}>{tag}</li>)}
                         </ul>
-                        <p className="flip-hint" aria-hidden="true">Hover for details and the link</p>
+                        <p className="flip-hint" aria-hidden="true">Hover for details</p>
                       </>
                     }
                     back={
                       <>
                         <p>{service.description}</p>
                         <p className="best-for">Best for: {service.bestFor}</p>
+                        {service.comingSoon ? (
+                          <p className="soon-button">Opening soon</p>
+                        ) : (
                         <a className="button button-white" href={service.href} target="_blank" rel="noopener noreferrer">
                           {service.action}
                           <span className="visually-hidden"> (opens in a new tab)</span>
                         </a>
+                        )}
                       </>
                     }
                   />
@@ -452,8 +464,8 @@ export default function Home() {
             <nav aria-label="Services">
               <h2 className="footer-title">Services</h2>
               <ul>
-                <li><a href="https://cafe.olutechworld.com">Olutech Digital Cafe</a></li>
-                <li><a href="https://research.olutechworld.com">Olutech Digital Research Desk</a></li>
+                <li>Olutech e-Services Desk (opening soon)</li>
+                <li>Olutech Digital Research Desk (opening soon)</li>
                 <li><a href="https://lab.olutechworld.com">Olutech Digital Lab</a></li>
               </ul>
             </nav>

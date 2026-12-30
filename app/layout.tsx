@@ -8,7 +8,7 @@ import "./globals.css";
 
 const title = "Olutech DigitalHub | Online cyber cafe, research and IoT";
 const description =
-  "Cafe services, research assistant services and IoT engineering from a registered Ilorin business. See the written scope and price in naira before you pay.";
+  "Registrations, documents, research help and IoT engineering from a registered Ilorin business. See the written scope and price in naira before you pay.";
 
 export const metadata: Metadata = {
   title: { default: title, template: "%s | Olutech DigitalHub" },
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   applicationName: "Olutech DigitalHub",
   keywords: [
     "Olutech DigitalHub",
-    "Olutech Digital Cafe",
+    "Olutech e-Services Desk",
     "Olutech Digital Research Desk",
     "Olutech Digital Lab",
     "online cyber cafe Nigeria",
@@ -35,12 +35,12 @@ export const metadata: Metadata = {
     siteName: "Olutech DigitalHub",
     locale: "en_NG",
     type: "website",
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Olutech DigitalHub: one hub for your digital tasks, research and engineering" }]
+    images: [{ url: "/og-image-v2.jpg", width: 1200, height: 630, alt: "Olutech DigitalHub: one hub for your digital tasks, research and engineering" }]
   },
   twitter: {
     card: "summary_large_image",
     title: "Olutech DigitalHub | One hub for three services",
-    images: ["/og-image.jpg"],
+    images: ["/og-image-v2.jpg"],
     description
   }
 };

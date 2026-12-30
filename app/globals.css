@@ -191,6 +191,8 @@ h3 { font-size: 1.25rem; }
 .tag-list-front { margin-block: 1rem 1.5rem; }
 .tag-list-front li { background: color-mix(in srgb, var(--k) 10%, #fff); color: var(--ink); border: 1px solid color-mix(in srgb, var(--k) 25%, #fff); }
 .best-for { font-size: 0.9375rem; }
+.soon-badge { align-self: flex-start; margin-block-start: 0.75rem; padding: 0.15rem 0.7rem; border-radius: 999px; background: #fdf0c8; color: #5c4300; font: 700 0.875rem var(--display); }
+.face-back .soon-button, .soon-button { align-self: flex-start; padding: 0.6rem 1.3rem; border: 2px dashed currentColor; border-radius: 999px; font: 700 1rem var(--display); }
 .face-back .button { margin-block-start: 0.5rem; }
 .flip-hint, .flip-toggle { display: none; margin-block-start: auto; }
 .flip-hint { font-size: 0.875rem; color: var(--muted); }

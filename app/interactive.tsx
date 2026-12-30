@@ -56,18 +56,20 @@ const jobs: { label: string; service: ServiceKey }[] = [
   { label: "Document my technical project", service: "lab" }
 ];
 
-const results: Record<ServiceKey, { name: string; line: string; href: string; action: string }> = {
+const results: Record<ServiceKey, { name: string; line: string; href: string; action: string; comingSoon?: boolean }> = {
   cafe: {
-    name: "Olutech Digital Cafe",
-    line: "Everyday digital tasks, handled by our staff. You see what is needed and what it costs before you pay.",
+    name: "Olutech e-Services Desk",
+    line: "Registrations, results and documents, handled online by our staff. You see what is needed and what it costs before you pay.",
     href: "https://cafe.olutechworld.com",
-    action: "Open the Digital Cafe"
+    action: "Open the e-Services Desk",
+    comingSoon: true
   },
   research: {
     name: "Olutech Digital Research Desk",
     line: "Research assistance that makes your work stronger and keeps it yours. Scope and price come first.",
     href: "https://research.olutechworld.com",
-    action: "Open the Research Desk"
+    action: "Open the Research Desk",
+    comingSoon: true
   },
   lab: {
     name: "Olutech Digital Lab",
@@ -106,10 +108,14 @@ export function ServiceFinder() {
           <>
             <h3>{result.name}</h3>
             <p>{result.line}</p>
-            <a className="button" href={result.href} target="_blank" rel="noopener noreferrer">
-              {result.action}
-              <span className="visually-hidden"> (opens in a new tab)</span>
-            </a>
+            {result.comingSoon ? (
+              <p className="soon-button">Opening soon</p>
+            ) : (
+              <a className="button" href={result.href} target="_blank" rel="noopener noreferrer">
+                {result.action}
+                <span className="visually-hidden"> (opens in a new tab)</span>
+              </a>
+            )}
           </>
         ) : (
           <p className="finder-empty">Choose the job that sounds closest and we will name the right service.</p>
@@ -217,7 +223,7 @@ export function FlipCard({ id, name, front, back }: { id: string; name: string; 
       <div className="face face-front" inert={touch && flipped}>
         {front}
         <button type="button" className="flip-toggle" ref={frontButton} aria-expanded={flipped} aria-controls={`${id}-back`} onClick={toggle}>
-          Tap for details and the link
+          Tap for details
           <span className="visually-hidden"> about {name}</span>
         </button>
       </div>

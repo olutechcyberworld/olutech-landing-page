@@ -1,6 +1,6 @@
 # **Privacy Notice**
 
-*Olutech DigitalHub. Last updated 18 December 2026.*
+*Olutech DigitalHub. Last updated 29 December 2026.*
 
 This notice applies to olutechworld.com, every Olutech DigitalHub sub-domain, and requests made through WhatsApp or email. Each service also has a schedule that adds details for that service. Where a schedule differs from this notice on a matter concerning its service, the schedule applies. No schedule removes a right that the law gives you.
 
@@ -22,7 +22,7 @@ WhatsApp and email. We see your number or email address, your name as shown, and
 
 Records of agreement. We record the notice and service wording you saw and when you agreed, including any parental consent.
 
-**Protecting our forms.** Forms may use Cloudflare Turnstile to detect automated abuse, and short-lived counters keyed to a scrambled form of your network or email address.
+**Protecting our forms.** Forms may use an automated security check to detect automated abuse, and short-lived counters keyed to a scrambled form of your network or email address.
 
 # **3. Why we use it and our lawful basis**
 
@@ -46,14 +46,13 @@ Anyone under 18 may use our services only with the consent of a parent or guardi
 
 Our requests are handled by real people. We do not currently use artificial intelligence tools to process your documents or drafts. Only the staff who need your information to carry out your request may open it.
 
-We use these service providers:
+We share data with these recipients and categories of service provider:
 
-| Provider | Function |
+| Recipient | Function |
 | :---- | :---- |
-| Supabase | Database, sign-in and file storage |
-| Cloudflare | Website hosting, domain services and form protection |
-| Resend | Email for the Olutech Digital Cafe and the Digital Research Desk |
-| Brevo | Email for the Digital Lab |
+| Database and storage providers | Database, sign-in and file storage |
+| Hosting and security providers | Website hosting, domain services and form protection |
+| Email delivery providers | Service emails, such as confirmations and deliveries |
 | Google | Sign-in, and YouTube videos you choose to play |
 | Meta | WhatsApp messaging, if you contact us that way |
 
@@ -67,7 +66,7 @@ Our database and file storage are located in the European Union. Our email, host
 
 | Record | Period |
 | :---- | :---- |
-| Request details and delivered files (Olutech Digital Cafe and Digital Research Desk) | As stated in the service schedule |
+| Request details and delivered files (Olutech e-Services Desk and Digital Research Desk) | As stated in the service schedule |
 | Digital Lab records | As stated in the Lab schedule |
 | Payment records and the minimal business record of a request | 6 years |
 | Records of consent and agreement | 6 years |
